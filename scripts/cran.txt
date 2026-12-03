@@ -1,0 +1,10 @@
+# R packages the manuscript uses, beyond rProject's (scripts/rproject.sh).
+# dynr comes from the base image (ijapesigan/dev, built from source in
+# docker-ssm); listed here so check.sh fails the build if it does not load.
+
+# Models
+dynr
+
+# Figures
+ggplot2
+magick

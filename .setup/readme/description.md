@@ -1,0 +1,1 @@
+The image for the manuscript project [manEmotionMultipleTimescales](https://github.com/jeksterslab/manEmotionMultipleTimescales): built on `ijapesigan/dev` (which carries dynr), with RStudio Server, pandoc, Quarto, TinyTeX, and rProject.

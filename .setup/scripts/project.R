@@ -17,6 +17,12 @@
 
 project <- "docker-manemotionmultipletimescales"
 
+type <- "docker"
+
+workflows <- c(
+  "docker-build-push-multi"
+)
+
 rproject_ver <- NULL
 
 pkg_cran <- c()
